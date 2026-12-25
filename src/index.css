@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-espresso-950: #241A15;
+  --color-espresso-900: #3A2B24;
+  --color-espresso-800: #4E3B31;
+  --color-espresso-700: #664F43;
+  --color-mustard-600: #8F6D2B;
+  --color-mustard-500: #C6A15B;
+  --color-mustard-100: #F4ECDA;
+  --color-mustard-50: #FAF5E8;
+  --color-olive-700: #545B3C;
+  --color-olive-600: #747B55;
+  --color-olive-50: #EEF0E6;
+  --color-cream: #F1EBDD;
+  --color-ivory: #FAF8F3;
+  --color-surface: #FFFFFF;
+  --color-ink: #3A2B24;
+  --color-ink-muted: #6E6156;
+  --color-line: #E6DECE;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    background-color: #FAF8F3;
+    color: #3A2B24;
+  }
+
+  h1, h2, .font-serif-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  button, a, select, input, textarea {
+    outline-color: #C6A15B;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom restrained scrollbar for tables and calendars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #D5C8B0;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #AE9F85;
+}

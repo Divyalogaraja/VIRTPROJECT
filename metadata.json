@@ -1,0 +1,6 @@
+{
+  "name": "InnReservaa",
+  "description": "InnReservaa — Hotel Chain Direct Booking & Loyalty Platform. Book Direct. Stay Better. Get Rewarded.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
